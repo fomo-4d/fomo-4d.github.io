@@ -1,0 +1,31 @@
+FoMo — A Motion Study
+Opening footage and credits
+
+FoMo project collection — horse, cat, dragon and scorpion, plus the reconstructed horse mesh.
+https://fomo-4d.github.io/
+
+DAVIS 2017 — Original video sequences distributed by the DAVIS authors
+bear, bmx-trees, breakdance-flare, dance-jump, dance-twirl, goat, hockey, horsejump-high, kite-surf, libby, mallard-fly, paragliding-launch, rollerblade, snowboard, surf, swing, tennis
+Federico Perazzi et al., CVPR 2016. Jordi Pont-Tuset et al., 2017.
+https://davischallenge.org/davis2017/code.html
+Package terms of use: Creative Commons Attribution–NonCommercial 4.0 International.
+https://creativecommons.org/licenses/by-nc/4.0/
+
+Afanasyeva floor routine Mexican Open 2011 — jimezm
+https://commons.wikimedia.org/wiki/File:Afanasyeva_floor_routine_Mexican_Open_2011.webm
+CC BY 3.0   https://creativecommons.org/licenses/by/3.0/
+
+Spinner dolphins in Hawaii — Samuel Nowack
+https://commons.wikimedia.org/wiki/File:Spinner_dolphins_in_Hawaii.webm
+CC BY 3.0   https://creativecommons.org/licenses/by/3.0/
+
+Amber Glenn 2025 Worlds Free Skate 3A 01.webm — FloweringDagwood
+https://commons.wikimedia.org/wiki/File:Amber_Glenn_2025_Worlds_Free_Skate_3A_01.webm
+CC BY 4.0   https://creativecommons.org/licenses/by/4.0
+
+VARVARA FILIOU (Ribbon)-RG Dundee WC Sofia 2014.webm — RgFanBgRKiryakov
+https://commons.wikimedia.org/wiki/File:VARVARA_FILIOU_(Ribbon)-RG_Dundee_WC_Sofia_2014.webm
+CC BY 3.0   https://creativecommons.org/licenses/by/3.0
+
+The opening uses silent, cropped and retimed excerpts to introduce the research question.
+Model demonstrations, trajectories and benchmark values come from the FoMo project.

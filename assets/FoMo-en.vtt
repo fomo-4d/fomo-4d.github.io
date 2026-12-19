@@ -1,0 +1,138 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:02.250
+Can we recover complex 3D motion
+
+2
+00:00:02.250 --> 00:00:03.042
+from any video?
+
+3
+00:00:03.125 --> 00:00:05.315
+FoMo generates native 4D trajectories
+
+4
+00:00:05.315 --> 00:00:07.583
+from a video and a reference mesh.
+
+5
+00:00:08.125 --> 00:00:09.755
+Follow one vertex through the clip.
+
+6
+00:00:09.755 --> 00:00:12.792
+Its position in every frame
+gives us a trajectory.
+
+7
+00:00:13.417 --> 00:00:15.717
+FoMo learns a flow from Gaussian noise
+
+8
+00:00:15.717 --> 00:00:17.875
+to the full set of vertex trajectories.
+
+9
+00:00:18.125 --> 00:00:20.458
+But in the noise, which
+point belongs to the hoof?
+
+10
+00:00:21.000 --> 00:00:23.700
+Each token represents
+one vertex in one frame.
+
+11
+00:00:23.700 --> 00:00:25.542
+It carries two sets of coordinates.
+
+12
+00:00:25.792 --> 00:00:27.892
+One stays fixed on the reference mesh.
+
+13
+00:00:27.892 --> 00:00:30.500
+The other changes as the
+trajectory takes shape.
+
+14
+00:00:31.167 --> 00:00:33.377
+The generation block uses 3D RoPE
+
+15
+00:00:33.377 --> 00:00:36.167
+to encode each vertex's
+current noisy position.
+
+16
+00:00:36.417 --> 00:00:39.157
+Temporal attention follows
+a vertex across frames.
+
+17
+00:00:39.157 --> 00:00:41.625
+Other layers attend across
+all points and times.
+
+18
+00:00:41.875 --> 00:00:44.395
+Video cross-attention
+reads the driving frame
+
+19
+00:00:44.395 --> 00:00:45.250
+for that instant.
+
+20
+00:00:45.792 --> 00:00:48.432
+The reference block uses
+fixed mesh coordinates,
+
+21
+00:00:48.432 --> 00:00:51.375
+so each vertex keeps the
+same encoding across frames.
+
+22
+00:00:51.625 --> 00:00:53.815
+Topology attention follows mesh edges,
+
+23
+00:00:53.815 --> 00:00:56.250
+gathering features up to
+five hops from the hoof.
+
+24
+00:00:56.500 --> 00:00:58.290
+Image cross-attention reads features
+
+25
+00:00:58.290 --> 00:01:00.750
+from a rendered view
+of the reference mesh.
+
+26
+00:01:01.167 --> 00:01:02.627
+Reference adds shape cues,
+
+27
+00:01:02.627 --> 00:01:04.367
+generation adds motion cues,
+
+28
+00:01:04.367 --> 00:01:06.458
+and the same tokens enter the next pair.
+
+29
+00:01:06.833 --> 00:01:09.543
+FoMo substantially
+outperforms the other methods
+
+30
+00:01:09.543 --> 00:01:10.917
+on geometry metrics.
+
+31
+00:01:11.167 --> 00:01:13.417
+It also leads on every rendering metric.

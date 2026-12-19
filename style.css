@@ -107,3 +107,12 @@ header{justify-content:flex-end}
   .comparison:fullscreen .video-stage,.comparison:fullscreen .viewport{height:calc(100vh - 110px)}
   .citation pre{font-size:clamp(14px,.8vw,16px)}
 }
+
+.venue{color:var(--accent);font:700 clamp(15px,1.1vw,20px)/1.3 Manrope,sans-serif;letter-spacing:.13em;margin-bottom:16px}
+.film-heading,.film-info{display:flex;align-items:center;justify-content:space-between;gap:8px 18px;flex-wrap:wrap}
+.film-heading{margin-bottom:25px}.film-heading h2{margin:0}
+.film a{text-underline-offset:4px;text-decoration:underline;text-decoration-color:#abb9c8;font-weight:500}
+.film a:hover{text-decoration-color:currentColor}
+.film video{display:block;width:100%;height:auto;aspect-ratio:16/9;background:#10151e;border-radius:var(--radius)}
+.film-info{color:var(--muted);font-size:14px;margin-top:12px}
+@media(max-width:600px){.film-heading a,.film-info{font-size:12px}.film-heading{margin-bottom:16px}.venue{margin-bottom:12px}}
